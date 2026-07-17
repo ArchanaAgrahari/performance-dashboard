@@ -55,9 +55,6 @@ glass-panel UI.
 
 ---
 
-<img width="959" alt="InsightFlow dashboard overview" src="REPLACE_WITH_YOUR_SCREENSHOT_LINK_1" />
-<img width="818" alt="InsightFlow charts and records view" src="REPLACE_WITH_YOUR_SCREENSHOT_LINK_2" />
-
 ## 🎨 Design Direction
 
 InsightFlow is deliberately **light-themed** — a clean command-center, not a
