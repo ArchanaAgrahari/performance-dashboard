@@ -35,6 +35,9 @@ glass-panel UI.
 | 🗄️ Data | **Client-side mock generator** | `data/generateData.js` |
 
 ---
+<img width="1568" height="719" alt="image" src="https://github.com/user-attachments/assets/73746981-52f9-485c-af42-099970a0db1f" />
+<img width="1568" height="719" alt="image" src="https://github.com/user-attachments/assets/600b0279-4aef-4e91-943f-33aa1ff053ba" />
+
 
 ## ✨ Feature Checklist
 
